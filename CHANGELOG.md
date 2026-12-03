@@ -1,3 +1,16 @@
+## [1.6.3](https://github.com/ffflorian/lynx/compare/v1.6.2...v1.6.3) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** Bump cross-spawn from 7.0.6 to 7.1.2 ([#54](https://github.com/ffflorian/lynx/issues/54)) ([3d97c02](https://github.com/ffflorian/lynx/commit/3d97c02f851beb31bd439e33fb8164fa873eac03))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @ffflorian/oxfmt-config from 1.5.0 to 1.5.1 ([#51](https://github.com/ffflorian/lynx/issues/51)) ([9a12502](https://github.com/ffflorian/lynx/commit/9a12502492cd39df93877d23485bf6a0306fb0f7))
+* **deps-dev:** Bump @ffflorian/semantic-release-config ([#52](https://github.com/ffflorian/lynx/issues/52)) [ci skip] ([4f06251](https://github.com/ffflorian/lynx/commit/4f062516a034dc4a1cf9b33f5eb494780ac47b11))
+* **deps-dev:** Bump oxfmt from 0.79.0 to 0.80.0 ([#53](https://github.com/ffflorian/lynx/issues/53)) [ci skip] ([c08cf80](https://github.com/ffflorian/lynx/commit/c08cf80aab06fa10300e891bf950a7e5913fa99e))
+* **deps:** bump yarn to version 4.19.0 ([#50](https://github.com/ffflorian/lynx/issues/50)) [ci skip] ([e5e104f](https://github.com/ffflorian/lynx/commit/e5e104f3981d34c8fd89fe0116476735ab6ac5e3))
+
 ## [1.6.2](https://github.com/ffflorian/lynx/compare/v1.6.1...v1.6.2) (2026-11-26)
 
 ### Bug Fixes
