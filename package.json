@@ -29,14 +29,14 @@
   "homepage": "https://github.com/ffflorian/lynx#readme",
   "devDependencies": {
     "@ffflorian/oxfmt-config": "1.5.1",
-    "@ffflorian/semantic-release-config": "1.2.0",
+    "@ffflorian/semantic-release-config": "1.2.1",
     "@semantic-release/changelog": "7.0.0",
     "@semantic-release/git": "11.0.1",
     "@tailwindcss/cli": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "oxfmt": "0.79.0",
+    "oxfmt": "0.80.0",
     "semantic-release": "26.0.1",
     "tailwindcss": "4.3.5"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }
