@@ -1,3 +1,13 @@
+## [1.7.0](https://github.com/ffflorian/lynx/compare/v1.6.3...v1.7.0) (2026-12-07)
+
+### Features
+
+* Use the author image for link previews ([#56](https://github.com/ffflorian/lynx/issues/56)) ([0461152](https://github.com/ffflorian/lynx/commit/04611528c3c05e27ef5053a0a629b0bf1032ce31))
+
+### Miscellaneous Chores
+
+* Group [@ffflorian](https://github.com/ffflorian) dependency updates ([#55](https://github.com/ffflorian/lynx/issues/55)) [ci skip] ([ea7c350](https://github.com/ffflorian/lynx/commit/ea7c350422f36bf48a87a9c7ee898dddd5a6d5be))
+
 ## [1.6.3](https://github.com/ffflorian/lynx/compare/v1.6.2...v1.6.3) (2026-12-03)
 
 ### Bug Fixes
