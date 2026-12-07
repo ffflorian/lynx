@@ -68,6 +68,8 @@ The author name and image are displayed at the top of the page. Both are optiona
 
 Use `imageAlt` to describe the author image for screen reader users. When it is not set, the author name is used. Set it to an empty string (`imageAlt = ""`) if the image is purely decorative.
 
+The author image is also used for link previews (Open Graph and Twitter cards) on every page that does not set its own `images`. For the best preview quality, place an image of at least 600×600 pixels in the `assets` directory, so Hugo can resize it. The preview text comes from the page's `description` front matter, falling back to the start of the page content.
+
 ```toml
 [params.author]
 name = "Jane Doe"
