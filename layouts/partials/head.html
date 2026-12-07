@@ -19,10 +19,9 @@
     <meta name="title" content="{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}" />
   {{- end }}
   {{/* Metadata */}}
-  {{ with .Params.Description -}}
+  {{/* Same fallbacks as Hugo's Open Graph description */}}
+  {{ with or .Description .Summary .Site.Params.description | plainify | htmlUnescape | strings.TrimSpace -}}
     <meta name="description" content="{{ . }}" />
-  {{- else -}}
-    <meta name="description" content="{{ $.Site.Params.Description }}" />
   {{- end }}
   {{ with .Site.Params.keywords -}}
     <meta name="keywords" content="{{ . }}" />
@@ -77,6 +76,32 @@
   {{/* Social */}}
   {{ template "_internal/opengraph.html" . }}
   {{ template "_internal/twitter_cards.html" . }}
+  {{/* Use the author image for link previews when the page sets no images of its own */}}
+  {{ if not (partial "_funcs/get-page-images" .) }}
+    {{ with .Site.Params.Author.image }}
+      {{ $url := absURL . }}
+      {{ $width := 0 }}
+      {{ $height := 0 }}
+      {{ with or ($.Resources.GetMatch .) (resources.GetMatch .) }}
+        {{ $size := math.Min 600 .Width .Height | int }}
+        {{ with .Fill (printf "%dx%d" $size $size) }}
+          {{ $url = .Permalink }}
+          {{ $width = .Width }}
+          {{ $height = .Height }}
+        {{ end }}
+      {{ end }}
+      {{ $alt := $.Site.Params.Author.name | default $.Site.Title }}
+      {{ if isset $.Site.Params.Author "imagealt" }}
+        {{ $alt = $.Site.Params.Author.imageAlt }}
+      {{ end }}
+      <meta property="og:image" content="{{ $url }}" />
+      {{ with $width }}<meta property="og:image:width" content="{{ . }}" />{{ end }}
+      {{ with $height }}<meta property="og:image:height" content="{{ . }}" />{{ end }}
+      {{ with $alt }}<meta property="og:image:alt" content="{{ . }}" />{{ end }}
+      <meta name="twitter:image" content="{{ $url }}" />
+      {{ with $alt }}<meta name="twitter:image:alt" content="{{ . }}" />{{ end }}
+    {{ end }}
+  {{ end }}
   {{/* Generator */}}
   {{ if .Site.Params.attribution | default true }}
     {{ hugo.Generator }}
