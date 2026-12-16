@@ -35,7 +35,7 @@
     "@tailwindcss/cli": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
     "oxfmt": "0.82.0",
-    "semantic-release": "26.0.1",
+    "semantic-release": "26.0.2",
     "tailwindcss": "4.3.5"
   },
   "packageManager": "yarn@4.19.0"
