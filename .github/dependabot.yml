@@ -13,6 +13,10 @@ updates:
       ffflorian:
         patterns:
           - '@ffflorian/*'
+      semantic-release:
+        patterns:
+          - '@semantic-release/*'
+          - semantic-releases
       tailwindcss:
         patterns:
           - tailwindcss
