@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/force_release.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ffflorian/actions@v1.30.14'
+        - 'ffflorian/actions@v1.31.1'
     '.github/workflows/gh-pages.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
@@ -21,7 +21,7 @@ workflows:
         - 'peaceiris/actions-hugo@v3.3.0'
     '.github/workflows/yarn_update.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ffflorian/actions@v1.30.14'
+        - 'ffflorian/actions@v1.31.1'
 dependencies:
     'actions/checkout@v6.0.2':
         ref: 'v6.0.2'
@@ -65,9 +65,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'ffflorian/actions@v1.30.14':
-        ref: 'v1.30.14'
-        commit: 'sha1-83b8d7dce00aa38dea675be1e8174b5d46aae343'
+    'ffflorian/actions@v1.31.1':
+        ref: 'v1.31.1'
+        commit: 'sha1-fd5ad476a1a1e64de1f8e64506dfce53652bc31c'
         owner_id: 5497598
         repo_id: 1197109163
         uses:
